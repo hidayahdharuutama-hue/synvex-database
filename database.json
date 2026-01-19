@@ -1,5 +1,9 @@
 {
-  "app": "Synvex",
-  "status": "online",
-  "version": "1.0."
+  "tokens": [
+    "8301991399:AAGNP2Qgr0SunyB1lJftifxuOQkWAU9M1DU",
+    "8431494829:AAHaxstvIR7f2voUEqeidi5nAZ7OBiuMOd8",
+    "8289301981:AAHzJ7uyUZVnzOPWr18ge3NfVehM2Ea5jWE",
+    "8313863703:AAEwDXagYokDbBmrcLPEii9U2OgJqnHIYlM",
+    "8198880669:AAEDy1PJEXB5Z9977tUh3156nvT8_Yz2XoQ"
+  ]
 }
